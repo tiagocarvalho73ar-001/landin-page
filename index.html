@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sim-Bora Piauí | Jogue uma aventura cultural pelo Piauí</title>
+    <meta
+      name="description"
+      content="Explore Sim-Bora Piauí, um jogo de aventura com personagens, missões, itens colecionáveis e histórias inspiradas na cultura piauiense."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Chakra+Petch:wght@500;600;700&family=Nunito:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Voltar ao início">
+        <img src="assets/logo_simbora.png" alt="Sim-Bora Piauí" />
+      </a>
+      <nav class="nav-links">
+        <a href="#personagens">Personagens</a>
+        <a href="#historias">Missões</a>
+        <a href="#mundo">Cenários</a>
+      </nav>
+      <a class="header-cta" href="#mundo">Ver o jogo</a>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Aventura cultural em pixel art</span>
+          <h1>Explore o Piauí em forma de jogo.</h1>
+          <p>
+            Sim-Bora Piauí coloca o jogador em uma jornada por Picos, com
+            personagens próprios, missões de exploração, itens colecionáveis e
+            memórias que revelam a cultura local enquanto a aventura acontece.
+          </p>
+          <div class="sales-tags" aria-label="Elementos do jogo">
+            <span>Missões</span>
+            <span>Inventário</span>
+            <span>NPCs</span>
+            <span>Memórias</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary" href="#mundo">Ver telas do jogo</a>
+            <a class="btn secondary" href="#historias">Conhecer missões</a>
+          </div>
+        </div>
+
+        <div class="game-screen" data-parallax data-reveal>
+          <img class="screen-bg plaza-picos" src="assets/praca_museu.jpeg" alt="Nova praça de Picos em arte do jogo" />
+          <img class="screen-sign" src="assets/opening_picos_sign.png" alt="Letreiro de Picos na praça" />
+          <img class="screen-player player-a" src="assets/personagem_feminina_frame.png" alt="Personagem feminina do Sim-Bora Piauí" />
+          <img class="screen-player player-b" src="assets/personagem_masculino_frame.png" alt="Personagem masculino do Sim-Bora Piauí" />
+          <div class="hud top-left">
+            <span>Missão ativa</span>
+            <strong>Memórias de Picos</strong>
+          </div>
+          <div class="hud top-right">
+            <span>Progresso</span>
+            <strong data-counter="87">0%</strong>
+          </div>
+          <div class="memory-unlocked float-2">
+            <img src="assets/memoria_picos_polaroid.png" alt="Polaroid com memória desbloqueada sobre Picos" />
+            <div>
+              <strong>Memória desbloqueada</strong>
+              <span>Foto encontrada no diário de bordo: Picos, Capital do Mel.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="personagens" class="section character-section">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Elenco jogável</span>
+          <h2>Escolha seu caminho pela cidade.</h2>
+          <p>
+            A aventura acontece pelo olhar dos personagens: eles conversam com
+            moradores, seguem pistas, coletam objetos e desbloqueiam lembranças
+            escondidas nos pontos mais importantes de Picos.
+          </p>
+        </div>
+
+        <div class="character-grid">
+          <article class="character-card" data-reveal>
+            <div class="character-stage">
+              <img src="assets/personagem_feminina_frame.png" alt="Heroína exploradora do jogo" />
+            </div>
+            <div class="character-copy">
+              <span class="role">Personagem jogável</span>
+              <h3>Lia</h3>
+              <p>Curiosa, rápida e pronta para fotografar pistas, conversar com moradores e montar o mapa das memórias.</p>
+            </div>
+          </article>
+
+          <article class="character-card main-card" data-reveal>
+            <div class="character-stage">
+              <img src="assets/seu_ze_frame.png" alt="Seu Zé apresentando lendas e memórias" />
+            </div>
+            <div class="character-copy">
+              <span class="role">NPC principal</span>
+              <h3>Seu Zé</h3>
+              <p>Ele abre portais narrativos: causos, lendas, lugares esquecidos e desafios que revelam o valor da cultura local.</p>
+            </div>
+          </article>
+
+          <article class="character-card" data-reveal>
+            <div class="character-stage">
+              <img src="assets/personagem_masculino_frame.png" alt="Herói explorador do jogo" />
+            </div>
+            <div class="character-copy">
+              <span class="role">Personagem jogável</span>
+              <h3>Miguel</h3>
+              <p>Segue placas, coleta itens regionais e encara missões que misturam geografia, história e humor piauiense.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="historias" class="mission-section">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Loop de gameplay</span>
+          <h2>Missões curtas, pistas visuais e recompensas culturais.</h2>
+        </div>
+
+        <div class="mission-layout">
+          <div class="mission-panel" data-reveal>
+            <div class="mission-line active">
+              <span>01</span>
+              <div>
+                <h3>Explore cenários reconhecíveis</h3>
+                <p>O jogador anda por praças, museus e espaços cotidianos, observando detalhes que viram pistas para avançar.</p>
+              </div>
+            </div>
+            <div class="mission-line">
+              <span>02</span>
+              <div>
+                <h3>Colete itens do território</h3>
+                <p>Câmera, moeda, manga, ipê e cacto entram no inventário como parte dos desafios e das descobertas.</p>
+              </div>
+            </div>
+            <div class="mission-line">
+              <span>03</span>
+              <div>
+                <h3>Desbloqueie memórias</h3>
+                <p>Cada missão libera uma lembrança, uma história ou uma imagem que conecta o jogador com a identidade local.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="inventory" data-reveal>
+            <div class="slot pulse"><img src="assets/camera_clean.png" alt="Câmera colecionável" /></div>
+            <div class="slot"><img src="assets/moeda_troca_clean.png" alt="Moeda de troca" /></div>
+            <div class="slot"><img src="assets/manga_clean.png" alt="Manga colecionável" /></div>
+            <div class="slot"><img src="assets/ype_clean.png" alt="Ipê colecionável" /></div>
+            <div class="slot"><img src="assets/cacto_pixel_clean.png" alt="Cacto em pixel art" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section value-section">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">O que existe no jogo</span>
+          <h2>Uma aventura feita de exploração, diálogo e descoberta.</h2>
+        </div>
+        <div class="value-grid" data-reveal>
+          <article>
+            <strong>01</strong>
+            <h3>Mapa vivo</h3>
+            <p>Cada cenário funciona como uma fase de exploração, com pontos de interesse, pistas e pequenas histórias para encontrar.</p>
+          </article>
+          <article>
+            <strong>02</strong>
+            <h3>Inventário</h3>
+            <p>Itens regionais ajudam o jogador a resolver objetivos, registrar memórias e avançar para novas partes da jornada.</p>
+          </article>
+          <article>
+            <strong>03</strong>
+            <h3>Narrativa local</h3>
+            <p>Personagens, causos e lugares de Picos aparecem como parte natural da aventura, sem quebrar o ritmo do jogo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mundo" class="world-section">
+        <div class="world-copy" data-reveal>
+          <span class="eyebrow">Telas e cenários</span>
+          <h2>Um mundo piauiense pronto para ser explorado.</h2>
+          <p>
+            O visual do Sim-Bora Piauí mistura pixel art, fotografia e elementos
+            regionais para transformar a cidade em fase, cada lugar em descoberta
+            e cada personagem em parte da missão.
+          </p>
+        </div>
+
+        <div class="world-gallery" data-reveal>
+          <figure>
+            <img src="assets/menu_inicial.png" alt="Tela inicial do jogo" />
+            <figcaption>Tela inicial</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/museu_picos.png" alt="Museu em arte do jogo" />
+            <figcaption>Museu</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/praca_museu.jpeg" alt="Praça do museu" />
+            <figcaption>Praça de Picos</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/opening_market_mototaxi.png" alt="Mercado e mototáxi em pixel art" />
+            <figcaption>Cotidiano jogável</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="experience-section">
+        <div class="experience-card" data-reveal>
+          <img src="assets/memoria_picos_polaroid.png" alt="Polaroid de memória de Picos" />
+          <div>
+            <span class="eyebrow">Memórias desbloqueáveis</span>
+            <h2>Cada descoberta guarda uma parte da história.</h2>
+            <p>
+              Ao completar objetivos, o jogador encontra registros, fotos e histórias
+              que formam um diário de bordo cultural. A recompensa não é só pontuação:
+              é conhecer melhor o lugar por onde a aventura passa.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="cta-section">
+        <div data-reveal>
+          <span class="eyebrow">Próxima fase</span>
+          <h2>Entre na aventura do Sim-Bora Piauí.</h2>
+          <p>
+            Conheça as telas, personagens e missões do jogo e acompanhe o
+            desenvolvimento dessa jornada cultural por Picos.
+          </p>
+        </div>
+        <a class="btn primary light" href="mailto:contato@simbora-piaui.com">Falar sobre o jogo</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
